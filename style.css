@@ -1,0 +1,54 @@
+/* ACOA test sites (shared by every event; an event's theme.css may change the colour variables).
+   No external fonts or requests. Colours meet WCAG AA contrast:
+   text #1b1f24 on #ffffff (16:1), links #0b4f8a on #ffffff (8.6:1), header text #ffffff on #0b3d5c (11:1),
+   notice text #1b1f24 on #fff4d6 (15:1), quiet rows #46505a on #f6f8f9 (7.7:1). */
+:root { --text: #1b1f24; --bg: #ffffff; --link: #0b4f8a; --band: #0b3d5c; --soft: #eef3f7; --line: #c9d3dc; }
+* { box-sizing: border-box; }
+html { font-size: 100%; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+       line-height: 1.55; color: var(--text); background: var(--bg); }
+a { color: var(--link); text-underline-offset: 2px; }
+a:focus, a:hover { outline: 3px solid #f2b705; outline-offset: 2px; }
+.skip { position: absolute; left: -999px; top: 0; background: #ffffff; padding: 0.5rem 1rem; }
+.skip:focus { left: 1rem; z-index: 10; }
+header { background: var(--band); color: #ffffff; padding: 1rem; }
+header a { color: #ffffff; }
+.brand { display: flex; align-items: center; gap: 0.75rem; max-width: 52rem; margin: 0 auto; }
+.site-name { font-weight: 700; margin: 0; font-size: 1.05rem; }
+nav ul { list-style: none; padding: 0; margin: 0.75rem auto 0; max-width: 52rem; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
+nav a[aria-current="page"] { font-weight: 700; text-decoration-thickness: 3px; }
+main { max-width: 52rem; margin: 0 auto; padding: 1rem; }
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 0.5rem 0 1rem; }
+h2 { font-size: 1.3rem; margin: 2rem 0 0.5rem; }
+.lead { font-size: 1.15rem; }
+section.text { background: var(--soft); border-left: 4px solid var(--band); padding: 0.75rem 1rem; margin: 1rem 0; }
+section.text h2 { margin-top: 0.25rem; }
+table { border-collapse: collapse; width: 100%; margin: 0.5rem 0 1rem; }
+caption { text-align: left; font-weight: 700; padding: 0.25rem 0; }
+th, td { text-align: left; vertical-align: top; padding: 0.5rem; border-bottom: 1px solid var(--line); }
+th { background: var(--soft); }
+.test-notice { background: #fff4d6; border-bottom: 3px solid #8a6100; padding: 0.6rem 1rem; }
+.test-notice p { max-width: 52rem; margin: 0 auto; font-weight: 600; }
+nav.days ul { margin: 1rem 0; }
+nav.days a { font-weight: 600; }
+.part-title { font-weight: 700; margin: 0.25rem 0; }
+.day-theme { font-style: italic; margin: 0.25rem 0 0.5rem; }
+.detail { display: inline-block; font-size: 0.95rem; color: #3d4752; margin-top: 0.15rem; }
+tr.break td { color: #46505a; background: #f6f8f9; }
+footer { max-width: 52rem; margin: 2rem auto 0; padding: 1rem; border-top: 1px solid var(--line); font-size: 0.95rem; }
+@media (max-width: 36rem) {
+  h1 { font-size: 1.45rem; }
+  th, td { padding: 0.4rem 0.3rem; }
+  table.wide thead { display: none; }
+  table.wide tr { display: block; border-bottom: 1px solid var(--line); padding: 0.4rem 0; }
+  table.wide td, table.wide th { display: block; border: 0; padding: 0.1rem 0.3rem; background: none; }
+  table.wide td:empty { display: none; }
+}
+@media print {
+  .skip, header nav, nav.days { display: none; }
+  header { background: none; color: #000000; border-bottom: 2px solid #000000; }
+  a { color: #000000; }
+  .test-notice { background: none; border: 2px solid #000000; }
+  table.wide thead { display: table-header-group; }
+  tr { break-inside: avoid; }
+}
