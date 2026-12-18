@@ -1,3 +1,4 @@
-/* TSTW 2027 test site: only the colours differ from the shared style.css.
-   Header text #ffffff on #1d4d3f (9.6:1), links #1b5e4a on #ffffff (7.6:1), both WCAG AA. */
-:root { --band: #1d4d3f; --link: #1b5e4a; --soft: #eef5f2; --line: #c6d6cf; }
+/* TSTW 2027 test site: only the color variables differ from the shared style.css.
+   Hero text #ffffff on #0f2b46 (14.4:1), hero secondary text #cbd5e1 on #0f2b46 (9.7:1),
+   links #1d4ed8 on #ffffff (6.7:1), button text #ffffff on #2563eb (5.2:1), all WCAG AA. */
+:root { --brand: #0f2b46; --brand-soft: #cbd5e1; --accent: #2563eb; --link: #1d4ed8; --tint: #eff6ff; --tint-ink: #1e40af; }

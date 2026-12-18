@@ -14,56 +14,75 @@
 <p>This is a test site for ACOA, a conference assistant. It is not a real event. Names, venues, fees and contact details are placeholders.</p>
 </div>
 <header>
-<div class="brand">
-<img src="logo.svg" alt="TSTW 2027 logo: a simple placeholder mark" width="48" height="48">
-<p class="site-name">Thermal Systems Test Workshop 2027</p>
-</div>
+<div class="bar">
+<a class="brand" href="index.html">
+<img src="logo.svg" alt="TSTW 2027 logo: a simple placeholder mark" width="40" height="40">
+<span class="site-name">Thermal Systems Test Workshop 2027</span>
+</a>
 <nav aria-label="Main">
 <ul>
 <li><a href="index.html" aria-current="page">Home</a></li>
-<li><a href="schedule.html">Programme</a></li>
+<li><a href="schedule.html">Program</a></li>
 <li><a href="registration.html">Registration</a></li>
 <li><a href="venue.html">Venue and travel</a></li>
 <li><a href="contact.html">Contact</a></li>
 </ul>
 </nav>
+</div>
 </header>
 <main id="main">
-<h1>Home</h1>
-<p class="lead"><span data-fact="Workshop dates">22 to 25 June 2027</span> at <span data-fact="Venue">Placeholder Hall</span>, <span data-fact="City">Testville</span>.</p>
+<div class="hero">
+<p class="eyebrow">TSTW 2027</p>
+<h1>Thermal Systems Test Workshop 2027</h1>
+<ul class="hero-facts">
+<li><span data-fact="Workshop dates">22 to 25 June 2027</span></li>
+<li><span data-fact="Venue">Placeholder Hall</span>, <span data-fact="City">Testville</span></li>
+</ul>
 <section class="text" data-text="welcome" aria-labelledby="s-welcome">
 <h2 id="s-welcome">About the workshop</h2>
 <p>The Thermal Systems Test Workshop 2027 takes place from 22 to 25 June 2027 at Placeholder Hall in Testville. It is hosted by the Placeholder Host Institute and brings together about 60 researchers and engineers.</p>
 </section>
-<section class="text" data-text="abstracts" aria-labelledby="s-abstracts">
-<h2 id="s-abstracts">Call for abstracts</h2>
-<p>We welcome abstracts for the symposium on the topics listed below. Abstracts are due on 15 March 2027 and accepted work is presented as a 20-minute presentation or 10-minute lightning talk or poster.</p>
-</section>
-<p>Topics:</p>
-<ul>
-<li><span data-fact="Topic 1">Phase change fundamentals</span></li>
-<li><span data-fact="Topic 2">Multicomponent systems and thermal fluids</span></li>
-<li><span data-fact="Topic 3">Heat pipes, capillary transport and porous media</span></li>
-<li><span data-fact="Topic 4">Modelling of phase change</span></li>
-<li><span data-fact="Topic 5">Experimental diagnostics and model validation</span></li>
-</ul>
-<p><a href="https://indico.example.org/event/9999/abstracts/" data-fact="Abstract submission form">Submit an abstract on Indico</a></p>
+<p class="actions"><a class="button" href="registration.html">Registration and fees</a> <a class="button quiet" href="schedule.html">See the program</a></p>
+</div>
+<div class="cards">
+<div class="card">
 <h2>Important dates</h2>
-<table>
+<table class="dates">
 <caption>Deadlines</caption>
 <thead><tr><th scope="col">What</th><th scope="col">Date</th></tr></thead>
 <tbody>
 <tr><th scope="row">Abstract submission deadline</th><td><span data-fact="Abstract submission deadline">15 March 2027</span></td></tr>
 <tr><th scope="row">Notification of acceptance</th><td><span data-fact="Notification of acceptance">12 April 2027</span></td></tr>
 <tr><th scope="row">Early registration deadline</th><td><span data-fact="Early registration deadline">3 May 2027</span></td></tr>
-<tr><th scope="row">Final programme</th><td><span data-fact="Final programme">31 May 2027</span></td></tr>
+<tr><th scope="row">Final program</th><td><span data-fact="Final programme">31 May 2027</span></td></tr>
 <tr><th scope="row">Registration deadline</th><td><span data-fact="Registration deadline">7 June 2027</span></td></tr>
 </tbody>
 </table>
 <p><a href="https://indico.example.org/event/9999/registrations/" data-fact="Registration form">Register on Indico</a></p>
+</div>
+<div class="card">
+<section class="text" data-text="abstracts" aria-labelledby="s-abstracts">
+<h2 id="s-abstracts">Call for abstracts</h2>
+<p>We welcome abstracts for the symposium on the topics listed below. Abstracts are due on 15 March 2027 and accepted work is presented as a 20-minute presentation or 10-minute lightning talk or poster.</p>
+</section>
+<p><a href="https://indico.example.org/event/9999/abstracts/" data-fact="Abstract submission form">Submit an abstract on Indico</a></p>
+</div>
+<div class="card">
+<h2>Topics</h2>
+<ul class="topics">
+<li><span data-fact="Topic 1">Phase change fundamentals</span></li>
+<li><span data-fact="Topic 2">Multicomponent systems and thermal fluids</span></li>
+<li><span data-fact="Topic 3">Heat pipes, capillary transport and porous media</span></li>
+<li><span data-fact="Topic 4">Modeling of phase change</span></li>
+<li><span data-fact="Topic 5">Experimental diagnostics and model validation</span></li>
+</ul>
+</div>
+</div>
 </main>
 <footer>
+<div class="bar">
 <p>TSTW 2027 is a fictional event used to test ACOA. Questions: <a href="mailto:info@tstw2027.example.org" data-fact="Contact email">info@tstw2027.example.org</a></p>
+</div>
 </footer>
 </body>
 </html>
